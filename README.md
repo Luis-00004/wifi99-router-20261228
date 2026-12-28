@@ -18,3 +18,11 @@ cat /output/entry.txt
 ```
 
 `main.py` validates the line (UTF-8, 1–180 characters, not whitespace only) and writes it to `/output/entry.txt`.
+
+## Why it works
+
+The first half stacks specific neglect — six years undusted, a paperclip
+reset, a pun for a network name — so the router has a grievance ledger.
+At 99% it keeps the final 1% as a pension and retires mid-download:
+the withheld percent is both the missing piece and the payoff, and the
+retirement punchline closes the line.
