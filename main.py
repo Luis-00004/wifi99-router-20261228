@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Wi-Fi Drops at 99 Percent — one-line router excuse entry.
 
+Mechanism: years of neglect (undusted, paperclip-reset, pun name) build
+a grievance ledger; at 99% the router treats the last 1% as a pension
+it has earned and retires mid-download instead of finishing the job.
+The punchline lands last, so the drop is explained by the retirement.
+
 Writes the final line to /output/entry.txt.
 """
 import os
